@@ -67,7 +67,7 @@
 | 08-mitre-threat-hunt | ATT&CK-aligned threat hunting scripts | [View Repo](https://github.com/GIDEON-BARRYMOORE-DANIEL/threat-hunting-apt-ttp-analysis-mitre-attack-uk-insurance.git) |
 | 09-phishing-simulation | Lab-based phishing campaign and metrics | [View Repo](https://github.com/GIDEON-BARRYMOORE-DANIEL/phishing-attack-simulation-lab) |
 | 10-phishing-email-forensics | Email header and domain analysis toolkit | [View Repo](https://github.com/GIDEON-BARRYMOORE-DANIEL/phishing-email-forensics) |
-| 11-linux-permissions-audit | Identifying world-writable and SUID files | [View Repo](#) |
+| 11-linux-permissions-audit | Identifying world-writable and SUID files | [View Repo](https://github.com/GIDEON-BARRYMOORE-DANIEL/linux-permissions-audit) |
 | 12-sqli-ddos-sim | SQLi exploitation and DDoS alert tuning | [View Repo](#) |
 | 13-malware-analysis | Static and dynamic malware triage | [View Repo](#) |
 | 14-threat-modelling | web database architecture | [View Repo](https://github.com/GIDEON-BARRYMOORE-DANIEL/threat-modeling-web-database-architecture)
